@@ -135,3 +135,13 @@ a {
     text-align: center;
     margin-top: 40px;
 }
+
+footer {
+    font-family: "Alice", serif;
+    font-weight: 400;
+    font-size: 16px;
+    display: flex;
+    justify-content: center;
+    margin-top: 65px;
+    color: #333333;
+}
