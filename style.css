@@ -15,7 +15,6 @@ body {
 #page {
     padding: 40px;
     box-sizing: border-box;
-
 }
 
 header h2 {
@@ -92,6 +91,10 @@ hr {
     text-align: justify;
 }
 
+ul {
+    margin-bottom: 48px;
+}
+
 ul p {
     font-size: 16px;
     color: #333333;
@@ -110,15 +113,15 @@ a {
     font-weight: bold;
 }
 
-#articles ul:last-of-type li:nth-child(1) a {
+#articles ul:last-of-type li:nth-child(2) a {
     color: #591B98;
 }
 
-#articles ul:last-of-type li:nth-child(2) a {
+#articles ul:last-of-type li:nth-child(3) a {
     color: #E5245E;
 }
 
-#articles ul:last-of-type li:nth-child(3) a {
+#articles ul:last-of-type li:nth-child(4) a {
     color: #E95E10;
 }
 
