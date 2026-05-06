@@ -125,3 +125,13 @@ a {
     color: #E95E10;
 }
 
+#articles ul:last-of-type {
+    margin-bottom: 40px;
+}
+
+#last-text p {
+    font-size: 16px;
+    color: #333333;
+    text-align: center;
+    margin-top: 40px;
+}
